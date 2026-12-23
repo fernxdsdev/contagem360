@@ -143,7 +143,7 @@ function validarCadastro($validator)
 
     $validator->maxLength(
         "telefone",
-        10,
-        "O telefone do cliente deve conter no máximo 10 dígitos.(controllerCliente)"
+        11,
+        "O telefone do cliente deve conter no máximo 11 dígitos.(controllerCliente)"
     );
 }
