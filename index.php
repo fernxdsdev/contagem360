@@ -16,5 +16,11 @@
 
     
 
-     require_once __DIR__ . "/routes.php";
+    // Define a view ($view) da página solicitada
+    require_once __DIR__ . "/routes.php";
+
+    // Páginas internas usam o mesmo cabeçalho e rodapé
+    require __DIR__ . "/layout/cabecalho.php";
+    require $view;
+    require __DIR__ . "/layout/rodape.php";
 

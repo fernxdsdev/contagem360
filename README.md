@@ -15,6 +15,7 @@ Portal que reúne eventos, notícias, turismo e comércio da cidade de Contagem 
 
 - Landing page com apresentação do portal
 - Formulário de cadastro de eventos com validação dos campos
+- Painel com cadastros de produtos, clientes e funcionários
 - Rotas em PHP e página 404 personalizada
 - Controllers em PHP que validam os dados e respondem em JSON
 - Classe `Validator` e funções auxiliares reutilizáveis
@@ -25,6 +26,7 @@ Portal que reúne eventos, notícias, turismo e comércio da cidade de Contagem 
 assets/        CSS, JavaScript e imagens das páginas
 config/        Constantes do sistema
 controllers/   Recebem e validam os dados dos formulários
+layout/        Cabeçalho e rodapé das páginas internas
 libs/          Funções auxiliares e classe Validator
 views/         Páginas exibidas ao usuário
 index.php      Entrada da aplicação
@@ -49,8 +51,7 @@ Projeto em desenvolvimento. Próximos passos:
 
 - [ ] Autenticação e sessão (o login atual é apenas demonstrativo)
 - [ ] Banco de dados e models
-- [ ] Telas de produtos e clientes
-- [ ] Página de notícias
+- [ ] Conteúdo da página de notícias
 
 ## Equipe
 
