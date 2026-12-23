@@ -1,93 +1,244 @@
-<!-- CSS da página -->
-<link rel="stylesheet" href="assets/css/funcionario.css">
+    <section class="py-5 bg-light">
 
-<div class="col-md-6 mx-auto mt-5">
+        <div class="container">
+    
+            <div class="row justify-content-center">
+    
+                <div class="col-lg-8">
+    
+                    <div class="card shadow-lg border-0 rounded-4 position-relative">
+    
+                        <!-- Botão Fechar -->
+                        <button type="button"
+                            class="btn btn-fechar position-absolute top-0 end-0 m-3"
+                            onclick="history.back()">
+    
+                            <i class="bi bi-x-lg fs-4"></i>
+    
+                        </button>
+    
+                        <div class="card-body p-5">
+    
+                            <h2 class="text-center fw-bold mb-4">
+                                <i class="bi bi-calendar-event text-primary"></i>
+                                Cadastro de Evento
+                            </h2>
 
-    <h2>Cadastro de funcionários</h2>
+                            <form id="formEvento">
 
-    <!-- Formulário -->
-    <form id="formFuncionario">
+                                <div class="row">
 
-        <!-- Nome -->
-        <div class="mb-3">
-            <label for="nome" class="form-label">Nome</label>
-            <div class="input-group">
-                <span class="input-group-text">
-                    <i class="bi bi-person"></i>
-                </span>
+                                    <div class="col-md-8 mb-3">
 
-                <input type="text" id="nome" name="nome" class="form-control">
+                                        <label for="nomeEvento" class="form-label">
+                                            Nome do Evento
+                                        </label>
 
-                <div class="invalid-feedback"></div>
-                <div class="valid-feedback"></div>
+                                        <input type="text" class="form-control" id="nomeEvento"
+                                            placeholder="Digite o nome do evento">
+
+                                        <div class="invalid-feedback">
+                                            Informe o nome do evento.
+                                        </div>
+
+                                    </div>
+
+                                    <div class="col-md-4 mb-3">
+
+                                        <label for="categoria" class="form-label">
+                                            Categoria
+                                        </label>
+
+                                        <select class="form-select" id="categoria">
+
+                                            <option value="" selected>
+                                                Selecione
+                                            </option>
+
+                                            <option>Show</option>
+                                            <option>Festival</option>
+                                            <option>Esportivo</option>
+                                            <option>Cultural</option>
+                                            <option>Feira</option>
+
+                                        </select>
+
+                                        <div class="invalid-feedback">
+                                            Selecione uma categoria.
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="row">
+
+                                    <div class="col-md-6 mb-3">
+
+                                        <label for="dataEvento" class="form-label">
+                                            Data
+                                        </label>
+
+                                        <input type="date" class="form-control" id="dataEvento">
+
+                                        <div class="invalid-feedback">
+                                            Informe a data.
+                                        </div>
+
+                                    </div>
+
+                                    <div class="col-md-6 mb-3">
+
+                                        <label for="horaEvento" class="form-label">
+                                            Horário
+                                        </label>
+
+                                        <input type="time" class="form-control" id="horaEvento">
+
+                                        <div class="invalid-feedback">
+                                            Informe o horário.
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="mb-3">
+
+                                    <label for="localEvento" class="form-label">
+                                        Local
+                                    </label>
+
+                                    <input type="text" class="form-control" id="localEvento"
+                                        placeholder="Ex.: Praça da Glória">
+
+                                    <div class="invalid-feedback">
+                                        Informe o local.
+                                    </div>
+
+                                </div>
+
+                                <div class="mb-3">
+
+                                    <label for="descricaoEvento" class="form-label">
+                                        Descrição
+                                    </label>
+
+                                    <textarea class="form-control" rows="5" id="descricaoEvento"
+                                        placeholder="Descreva o evento"></textarea>
+
+                                    <div class="invalid-feedback">
+                                        Informe uma descrição.
+                                    </div>
+
+                                </div>
+
+                                <div class="row">
+
+                                    <div class="col-md-6 mb-3">
+
+                                        <label for="organizador" class="form-label">
+                                            Organizador
+                                        </label>
+
+                                        <input type="text" class="form-control" id="organizador">
+                                        <div class="invalid-feedback">
+                                            Informe o nome do Organizador.
+                                        </div>
+
+                                    </div>
+
+                                    <div class="col-md-6 mb-3">
+
+                                        <label for="contato" class="form-label">
+                                            Contato
+                                        </label>
+
+                                        <input type="tel" class="form-control" id="contato"
+                                            placeholder="(31) 99999-9999">
+                                        <div class="invalid-feedback">
+                                            Informe o numero de contato.
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+
+
+                                <div class="mb-4    ">
+
+                                    <label for="imagemEvento" class="form-label">
+                                        Banner do Evento (opcional)
+                                    </label>
+
+                                    <input type="file" class="form-control" id="imagemEvento">
+                                </div>
+
+
+                                <div class="text-center">
+
+                                    <button type="submit" class="btn btn-primary px-5">
+
+                                        <i class="bi bi-check-circle"></i>
+                                        Cadastrar Evento
+
+                                    </button>
+
+
+                                    <button type="reset" class="btn btn-outline-primary px-5 ms-2">
+
+                                        Limpar
+
+                                    </button>
+
+                                </div>
+
+                            </form>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
             </div>
+
         </div>
 
-        <!-- CNPJ -->
-        <div class="mb-3">
-            <label for="cnpj" class="form-label">CNPJ</label>
-            <div class="input-group">
-                <span class="input-group-text">
-                    <i class="bi bi-building"></i>
-                </span>
+    </section>
+    <!-- Modal de Alerta -->
+<div class="modal fade" id="modalAlerta" tabindex="-1" aria-labelledby="modalAlertaLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content border-0 shadow">
 
-                <input type="text" id="cnpj" name="cnpj" class="form-control">
-
-                <div class="invalid-feedback"></div>
-                <div class="valid-feedback"></div>
+            <div class="modal-header bg-success text-white">
+                <h5 class="modal-title" id="modalAlertaLabel">
+                    <i class="bi bi-check-circle-fill me-2"></i>
+                    Sucesso
+                </h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
             </div>
-        </div>
 
-        <!-- Registro do Funcionário -->
-        <div class="mb-3">
-            <label for="regFunc" class="form-label">Registro do Funcionário</label>
-            <div class="input-group">
-                <span class="input-group-text">
-                    <i class="bi bi-card-text"></i>
-                </span>
+            <div class="modal-body text-center py-4">
+                <i class="bi bi-check-circle-fill text-success" style="font-size:70px;"></i>
 
-                <input type="text" id="regFunc" name="regFunc" class="form-control">
+                <h4 class="mt-3">Evento cadastrado!</h4>
 
-                <div class="invalid-feedback"></div>
-                <div class="valid-feedback"></div>
+                <p class="text-muted mb-0">
+                    O evento foi cadastrado com sucesso.
+                </p>
             </div>
-        </div>
 
-        <!-- PIS -->
-        <div class="mb-3">
-            <label for="pis" class="form-label">PIS</label>
-            <div class="input-group">
-                <span class="input-group-text">
-                    <i class="bi bi-credit-card-2-front"></i>
-                </span>
-
-                <input type="text" id="pis" name="pis" class="form-control">
-
-                <div class="invalid-feedback"></div>
-                <div class="valid-feedback"></div>
+            <div class="modal-footer justify-content-center">
+                <button type="button" class="btn btn-success" data-bs-dismiss="modal">
+                    OK
+                </button>
             </div>
+
         </div>
-
-        <!-- Botão -->
-        <button type="submit" class="btn btn-primary w-100">
-            Cadastrar
-        </button>
-
-    </form>
-
-    <!-- Mensagem de retorno -->
-    <div id="mensagem" class="alert d-none mt-3"></div>
-
+    </div>
 </div>
 
-<!-- jQuery -->
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-
-<!-- jQuery Validation -->
-<script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
-
-<!-- jQuery Mask -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.16/jquery.mask.min.js"></script>
-
 <!-- Script da página -->
-<script src="assets/js/funcionario.js"></script>
+<script src="scriptEv.js"></script>
